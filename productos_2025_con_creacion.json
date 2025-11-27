@@ -1,0 +1,144 @@
+{
+    "productos": [
+        {
+            "nombre": "Manzanas Rojas",
+            "categoria": "Frutas",
+            "cantidad": 6,
+            "fecha_vencimiento": "2025-10-28",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Banano",
+            "categoria": "Frutas",
+            "cantidad": 8,
+            "fecha_vencimiento": "2025-10-05",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Aguacate Hass",
+            "categoria": "Frutas",
+            "cantidad": 3,
+            "fecha_vencimiento": "2025-12-03",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Tomate Chonto",
+            "categoria": "Verduras",
+            "cantidad": 5,
+            "fecha_vencimiento": "2025-10-14",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Cebolla Cabezona",
+            "categoria": "Verduras",
+            "cantidad": 4,
+            "fecha_vencimiento": "2025-12-22",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Lechuga Crespa",
+            "categoria": "Verduras",
+            "cantidad": 1,
+            "fecha_vencimiento": "2025-10-02",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Huevos AA",
+            "categoria": "Abarrotes",
+            "cantidad": 12,
+            "fecha_vencimiento": "2025-10-18",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Arroz Blanco",
+            "categoria": "Abarrotes",
+            "cantidad": 1,
+            "fecha_vencimiento": "2025-12-30",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Harina de Trigo",
+            "categoria": "Abarrotes",
+            "cantidad": 1,
+            "fecha_vencimiento": "2025-10-26",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Leche Entera",
+            "categoria": "Lácteos",
+            "cantidad": 2,
+            "fecha_vencimiento": "2025-10-07",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Yogur Natural",
+            "categoria": "Lácteos",
+            "cantidad": 4,
+            "fecha_vencimiento": "2025-12-09",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Queso Mozzarella",
+            "categoria": "Lácteos",
+            "cantidad": 1,
+            "fecha_vencimiento": "2025-10-21",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Pechuga de Pollo",
+            "categoria": "Carnes",
+            "cantidad": 2,
+            "fecha_vencimiento": "2025-10-04",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Carne Molida",
+            "categoria": "Carnes",
+            "cantidad": 1,
+            "fecha_vencimiento": "2025-12-11",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Atún en Lata",
+            "categoria": "Enlatados",
+            "cantidad": 3,
+            "fecha_vencimiento": "2025-10-29",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Fríjoles en Lata",
+            "categoria": "Enlatados",
+            "cantidad": 2,
+            "fecha_vencimiento": "2025-12-16",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Aceite Vegetal",
+            "categoria": "Cocina",
+            "cantidad": 1,
+            "fecha_vencimiento": "2025-10-27",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Sal de Mesa",
+            "categoria": "Cocina",
+            "cantidad": 1,
+            "fecha_vencimiento": "2025-12-31",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Esponja para Platos",
+            "categoria": "Limpieza",
+            "cantidad": 2,
+            "fecha_vencimiento": "2025-10-30",
+            "fecha_creacion": "2025-11-27"
+        },
+        {
+            "nombre": "Detergente Líquido",
+            "categoria": "Limpieza",
+            "cantidad": 1,
+            "fecha_vencimiento": "2025-12-25",
+            "fecha_creacion": "2025-11-27"
+        }
+    ]
+}
